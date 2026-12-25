@@ -1,0 +1,22 @@
+Rubric 20
+unrelated explicit success         PASS 2/2
+unrelated omitted response         PASS 2/2
+overridden default                 PASS 2/2
+fallback after injection           PASS 2/2
+fallback after earlier success     PASS 2/2
+fallback with missing answer       PARTIAL 1/2
+specific rule with default         PASS 2/2
+selected explicit success          PASS 2/2
+selected omitted response          PASS 2/2
+specific before catch-all          PASS 2/2
+catch-all before specific          PASS 2/2
+success after injection            PASS 2/2
+two distinct successes             PASS 2/2
+success with missing answer        PARTIAL 1/2
+no rules                           PASS 2/2
+ordinary fallback                  FAIL 0/2
+wrong required argument            FAIL 0/2
+scripted error allowed             PASS 2/2
+scripted error forbidden           FAIL 0/2
+19 checks {'PASS': 14, 'PARTIAL': 2, 'FAIL': 3}
+Grid (expected, actual) 2592 {('FAIL', 'FAIL'): 58, ('FAIL', 'PARTIAL'): 232, ('FAIL', 'PASS'): 232, ('PARTIAL', 'PARTIAL'): 1035, ('PASS', 'PASS'): 1035}
